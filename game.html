@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>게임 · 가을 한 장</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="head"><a class="brand" href="index.html">
+        <svg viewBox="0 0 32 28" aria-hidden="true">
+            <path d="M3 7h6l2-4h9l2 4h7v18H3z"/>
+            <circle cx="16" cy="15.5" r="5.3"/>
+            <path d="M24 10h2"/>
+        </svg>
+        가을 한 장</a>
+        <nav aria-label="주 메뉴"><a href="index.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m3 12 9-8 9 8M6 10v10h5v-6h3v6h4V10"/>
+            </svg>
+            홈</a><a href="game.html" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 8h10q3 0 4 8t-6-1H9q-7 8-6 1t4-8zM7 10v5m-2-2h5m5-1h1m2 2h1"/>
+            </svg>
+            게임</a><a href="about.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21q0-11 8-11t8 11"/>
+            </svg>
+            나의 소개</a><a href="visit.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22S4 14 4 9a8 8 0 0 1 16 0q0 5-8 13z"/>
+                <circle cx="12" cy="9" r="2.5"/>
+            </svg>
+            오시는 길</a></nav>
+    </div>
+</header>
+<main class="page1">
+    <section class="intro">
+        <div class="tag">AUTUMN GAME</div>
+        <h1>가을 짝맞추기</h1>
+        <p class="summary">카드 두 장을 뒤집어 같은 가을 그림을 찾아보세요.</p></section>
+    <section class="game panel">
+        <div class="score"><strong id="score" aria-live="polite"></strong>
+            <button id="reset">다시 섞기 ↻</button>
+        </div>
+        <div id="board"></div>
+    </section>
+    <script src="game.js" defer></script>
+</main>
+<footer><span><svg viewBox="0 0 32 28" aria-hidden="true"><path d="M3 7h6l2-4h9l2 4h7v18H3z"/><circle cx="16" cy="15.5"
+                                                                                                      r="5.3"/><path
+        d="M24 10h2"/></svg> 가을 한 장</span><small>AUTUMN PHOTO DIARY</small></footer>
+</body>
+</html>
